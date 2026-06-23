@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+:root {
+    --roxo-marca: #5b289e;
+    --roxo-hover: #44227c;
+    --texto-principal: #111827;
+    --texto-secundario: #6b7280;
+    --borda: #d1d5db;
+    --fundo-form: #ffffff;
+}
+
+body {
+    background-color: var(--fundo-form);
+}
+
+.container-principal {
+    display: flex;
+    min-height: 100vh;
+}
+
+.painel-imagem {
+    flex: 1;
+    position: relative;
+    background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom right, rgba(91, 40, 158, 0.85), rgba(0, 0, 0, 0.7));
+    z-index: 1;
+}
+
+.conteudo-branding {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.logo-grande {
+    display: block;
+    margin: 0 auto 30px auto;
+    width: 170px;
+    height: auto;
+}
+
+.conteudo-branding h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.conteudo-branding p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.painel-form {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--fundo-form);
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+}
+
+.voltar {
+    margin-bottom: 25px;
+}
+
+.voltar a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--texto-secundario);
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    background: transparent;
+}
+
+.voltar a:hover {
+    background-color: #f3f4f6;
+    color: var(--roxo-marca);
+    padding-left: 8px; /* Pequeno movimento lateral no hover */
+}
+
+.titulo {
+    font-size: 2rem;
+    color: var(--texto-principal);
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    color: var(--texto-secundario);
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.label-com-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--texto-principal);
+}
+
+.link-esqueceu {
+    font-size: 0.8rem;
+    color: var(--roxo-marca);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.link-esqueceu:hover {
+    text-decoration: underline;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    font-size: 1rem;
+    color: var(--texto-principal);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--roxo-marca);
+    box-shadow: 0 0 0 4px rgba(91, 40, 158, 0.1);
+}
+
+#btn-entrar {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--roxo-marca);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#btn-entrar:hover {
+    background-color: var(--roxo-hover);
+}
+
+
+.texto-rodape {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--texto-secundario);
+}
+
+.texto-rodape a {
+    color: var(--roxo-marca);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.texto-rodape a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade Mobile */
+@media (max-width: 900px) {
+    .container-principal {
+        flex-direction: column;
+    }
+    
+    .painel-imagem {
+        display: none; 
+    }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Senha - Guardiãs das Águas</title>
+    <link rel="stylesheet" href="entrar.css"> <!-- Podemos reutilizar o CSS do login -->
+    <link rel="stylesheet" href="esqueceusenha.css"> <!-- Apenas para pequenos ajustes específicos -->
+    <link rel="icon" type="image/png" href="/IMG/icon.png">
+</head>
+<body>
+
+    <main class="container-principal">
+        
+        <!-- Lado Esquerdo: Mantém a identidade visual -->
+        <section class="painel-imagem">
+            <div class="overlay"></div>
+            <div class="conteudo-branding">
+                <img src="/IMG/logoD.png" alt="Logo Guardiãs das Águas e BioNova" class="logo-grande">
+                <h2>Segurança em primeiro lugar.</h2>
+                <p>Recupere seu acesso de forma rápida e segura para continuar no projeto.</p>
+            </div>
+        </section>
+
+        <!-- Lado Direito: Formulário de Recuperação -->
+        <section class="painel-form">
+            <div class="form-wrapper" id="area-recuperacao">
+                
+                <div class="voltar">
+                    <a href="entrar.html" title="Voltar para o Login">&#8592; Voltar ao Login</a>
+                </div>
+
+                <h1 class="titulo">Esqueceu a senha?</h1>
+                <p class="subtitulo">Digite o e-mail associado à sua conta e enviaremos um link para redefinir sua senha.</p>
+
+                <form id="form-recuperar">
+                    <div class="grupo-input">
+                        <label for="email-recuperacao">E-mail de cadastro</label>
+                        <input type="email" name="email-recuperacao" id="email-recuperacao" placeholder="exemplo@email.com" required>
+                    </div>
+
+                    <button type="submit" id="btn-enviar-link">Enviar link de recuperação</button>
+                </form>
+
+                <!-- Mensagem de Sucesso (Oculta por padrão, ativada via JS) -->
+                <div id="mensagem-sucesso" style="display: none;">
+                    <div class="icone-check">✓</div>
+                    <h3>E-mail enviado!</h3>
+                    <p>Se o endereço estiver em nossa base de dados, você receberá um link de redefinição em instantes. Verifique sua caixa de entrada e também o spam.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="esqueceusenha.js"></script>
+</body>
+</html>
